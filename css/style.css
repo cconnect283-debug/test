@@ -1,0 +1,9 @@
+.bold{
+font-weight: 800;
+}
+.cur{
+    font-style: italic;
+}
+.bg{
+    background: orchid;
+}
